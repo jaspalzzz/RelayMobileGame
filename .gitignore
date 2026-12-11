@@ -1,0 +1,22 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+!Tools/DomainVerify/*.csproj
+Tools/DomainVerify/bin/
+Tools/DomainVerify/obj/
+.DS_Store
+
+# Signing material must never be committed: losing or leaking the upload key ends the app's update path.
+*.keystore
+*.jks
+*.p12
+keystore.properties
+Tools/LevelGen/bin/
+Tools/LevelGen/obj/
+!Tools/LevelGen/*.csproj
